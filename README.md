@@ -1,0 +1,2 @@
+# antiafkf
+amazing
